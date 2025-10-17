@@ -1,0 +1,58 @@
+
+@use 'vuetify' with (
+  $body-font-family: 'Poppins, sans-serif',
+  $heading-font-family: 'Merriweather, serif'
+);
+
+
+body {
+  background-color: #f3e3c3;
+  color: #7a5230;
+  font-family: 'Playfair Display', 'Merriweather', serif;
+}
+
+
+.v-application {
+  font-family: 'Playfair Display', 'Merriweather', serif;
+}
+
+
+.v-btn {
+  border-radius: 14px !important;
+  text-transform: none !important;
+  font-weight: 700;
+  background-color: #c8a16b !important;
+  color: #7a5230 !important;
+  font-size: 1.15rem !important;
+  padding: 14px 32px !important;
+  box-shadow: 0 2px 12px rgba(122, 82, 48, 0.10);
+}
+
+
+.v-card {
+  border-radius: 18px !important;
+  background-color: #f7e6c6 !important;
+  color: #7a5230 !important;
+}
+
+
+.v-text-field,
+.v-textarea {
+  background-color: #f3e3c3 !important;
+  border-radius: 12px;
+  color: #7a5230 !important;
+}
+
+
+.v-application .v-toolbar {
+  box-shadow: none !important;
+  background-color: #e2c8a1 !important;
+  color: #7a5230 !important;
+}
+
+
+.v-chip {
+  font-weight: 600;
+  background-color: #e2c8a1 !important;
+  color: #7a5230 !important;
+}
